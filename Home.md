@@ -17,10 +17,6 @@ this is not a square matrix:
 
 ## Highlights
 
-The checking page should look like this:
-
-![index](assets/index.png)
-
 Increasing matrix: a matrix is said to be increasing matrix if for each column and row, the elements are in increasing order.
 
 ```
@@ -46,24 +42,3 @@ example for not increasing matrix
     - handles errors
       - if the input text area is empty
       - if the matrix that was given is not square
-
-
-More info is in the language specific description.
-
-## Getting Started
-
- - Fork this repository under your own account
- - Clone the forked repository to your computer
- - Commit your progress frequently and with descriptive commit messages
- - All your answers and solutions should go in this repository
-
-## What can I use?
-
- - You can use any resource online, but **work individually**
- - Instead of copy-pasting your answers and solutions, write them in your own words.
-
-### Continue with your class' language:
-
- - [C#](javacs.md)
- - [Java](javacs.md)
- - [JavaScript](javascript.md)
